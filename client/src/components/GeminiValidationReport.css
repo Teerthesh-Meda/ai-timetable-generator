@@ -1,0 +1,32 @@
+.gemini-validation { display: grid; gap: 0.9rem; margin: 1rem 0; padding: 1.1rem; border: 1px solid #dbe2eb; border-radius: 0.9rem; background: #fff; }
+.gemini-validation-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.gemini-validation-heading h2 { margin: 0.2rem 0; font-size: 1.15rem; }
+.gemini-validation-heading p, .gemini-validation-summary { margin: 0.3rem 0; color: #52627a; }
+.validation-status { flex: 0 0 auto; padding: 0.4rem 0.7rem; border-radius: 999px; font-weight: 700; font-size: 0.8rem; }
+.status-valid { color: #146c43; background: #e5f5ec; }
+.status-invalid { color: #a72727; background: #fde8e7; }
+.status-warning, .status-incomplete { color: #875509; background: #fff3d9; }
+.gemini-validation-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: 0.6rem; }
+.gemini-validation-stats > div { display: grid; gap: 0.2rem; min-width: 0; padding: 0.7rem; border: 1px solid #e4e9f0; border-radius: 0.65rem; background: #fafbfd; }
+.gemini-validation-stats strong { font-size: 1.15rem; color: #23334b; }
+.gemini-validation-stats span { color: #64748b; font-size: 0.78rem; }
+.validation-findings, .deterministic-comparison { border: 1px solid #e2e8f0; border-radius: 0.65rem; overflow: hidden; }
+.validation-findings summary, .deterministic-comparison summary { padding: 0.7rem 0.8rem; cursor: pointer; font-weight: 650; }
+.validation-findings ul, .deterministic-comparison ul { display: grid; gap: 0.55rem; margin: 0; padding: 0 1.4rem 0.8rem 2rem; }
+.validation-findings li { padding-left: 0.1rem; }
+.validation-findings li strong, .validation-findings li span { display: block; }
+.validation-findings li span { margin-top: 0.15rem; color: #52627a; }
+.tone-error { border-color: #f0c2bd; background: #fff8f7; }
+.tone-error summary { color: #a72727; }
+.tone-warning { border-color: #f1dcab; background: #fffcf5; }
+.tone-warning summary { color: #875509; }
+.tone-info, .tone-category { background: #fbfcfe; }
+.tone-pass { border-color: #cce8d7; background: #f7fcf9; }
+.tone-pass summary { color: #146c43; }
+.tone-recommendation { background: #f7f9fc; }
+.gemini-validation-error { padding: 0.8rem; border-radius: 0.6rem; color: #a72727; background: #fff0ef; }
+.validation-disagreement { display: grid; gap: 0.25rem; padding: 0.8rem; border: 1px solid #e7c777; border-radius: 0.6rem; color: #664407; background: #fff8e7; }
+.deterministic-comparison { padding-bottom: 0.4rem; background: #fbfcfe; }
+.deterministic-comparison p { margin: 0.2rem 0.8rem; }
+.gemini-validation-source { color: #738197; }
+@media (max-width: 600px) { .gemini-validation { padding: 0.8rem; } .gemini-validation-heading { align-items: flex-start; flex-direction: column; } .gemini-validation-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

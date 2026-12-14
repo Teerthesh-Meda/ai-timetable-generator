@@ -1,0 +1,38 @@
+[
+  {
+    "roomNumber": "LHC301",
+    "roomName": "Lecture Hall Complex 301",
+    "roomType": "Classroom",
+    "capacity": null
+  },
+  {
+    "roomNumber": "LHC303",
+    "roomName": "Lecture Hall Complex 303",
+    "roomType": "Classroom",
+    "capacity": null
+  },
+  {
+    "roomNumber": "LHC304",
+    "roomName": "Lecture Hall Complex 304",
+    "roomType": "Classroom",
+    "capacity": null
+  },
+  {
+    "roomNumber": "LHC305",
+    "roomName": "Lecture Hall Complex 305",
+    "roomType": "Classroom",
+    "capacity": null
+  },
+  {
+    "roomNumber": "CSELAB1",
+    "roomName": "CSE LAB 1",
+    "roomType": "Laboratory",
+    "capacity": null
+  },
+  {
+    "roomNumber": "CSELAB2",
+    "roomName": "CSE LAB 2",
+    "roomType": "Laboratory",
+    "capacity": null
+  }
+]

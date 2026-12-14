@@ -1,0 +1,1763 @@
+:root {
+  color-scheme: dark;
+  --text: #e8ebf8;
+  --muted: #a0a9c1;
+  --border: #343b55;
+  --surface: #20263a;
+  --surface-raised: #252c43;
+  --canvas: #151a2a;
+}
+
+body {
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(105, 88, 220, .18), transparent 34rem),
+    radial-gradient(ellipse at 6% 75%, rgba(47, 150, 164, .11), transparent 36rem),
+    var(--canvas);
+}
+
+.app-shell,
+.main-area {
+  background: transparent;
+}
+
+.topbar {
+  background: rgba(22, 27, 43, .9);
+  border-bottom-color: #303750;
+  box-shadow: 0 5px 22px rgba(4, 7, 18, .2);
+}
+
+.breadcrumb,
+.breadcrumb strong {
+  color: #dce1f3;
+}
+
+.breadcrumb-divider {
+  color: #68718b;
+}
+
+.icon-button,
+.sidebar-toggle {
+  color: #c4cbe0;
+  background: #222940;
+  border-color: #39415d;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+
+.icon-button:hover,
+.sidebar-toggle:hover {
+  color: #fff;
+  background: #2b3350;
+}
+
+.academic-year-picker {
+  color: #aeb7ce;
+}
+
+.academic-year-picker select,
+.search-box {
+  color: #dfe4f4;
+  background: #1b2235;
+  border-color: #343c57;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .18);
+}
+
+.academic-year-picker select,
+.search-box input {
+  color: #e4e8f5;
+}
+
+.search-box input::placeholder {
+  color: #7e89a4;
+}
+
+.search-box kbd {
+  color: #9da8c1;
+  background: #252d45;
+  border-color: #3b4563;
+}
+
+.search-results {
+  color: var(--text);
+  background: #20263a;
+  border-color: #3b4360;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .4);
+}
+
+.search-results section > button {
+  color: #e2e6f4;
+}
+
+.search-results section > button:hover,
+.search-results section > button.active {
+  background: #303556;
+}
+
+.search-results section > strong,
+.search-results small,
+.search-results > p {
+  color: #a4aec7;
+}
+
+.page-content {
+  color: var(--text);
+}
+
+.page-content h1,
+.page-content h2,
+.page-content h3,
+.section-heading h2,
+.panel-heading h2,
+.module-setup-panel h2 {
+  color: #eef0fb;
+}
+
+.page-content p,
+.welcome-description,
+.section-heading p,
+.panel-heading p,
+.module-heading > div > p,
+.module-panel-description,
+.module-info-panel p,
+.module-notice p {
+  color: #a2abc2;
+}
+
+.welcome-row {
+  background:
+    radial-gradient(ellipse at 94% 0%, rgba(125, 107, 241, .2), transparent 40%),
+    linear-gradient(120deg, #20263a 0%, #232842 57%, #292b4b 100%);
+  border-color: #353b5a;
+  box-shadow: 0 18px 38px rgba(3, 5, 15, .24), inset 0 1px 0 rgba(255, 255, 255, .07);
+}
+
+.welcome-row::after {
+  border-color: rgba(169, 157, 255, .13);
+  box-shadow: 0 0 0 26px rgba(169, 157, 255, .045), 0 0 0 54px rgba(169, 157, 255, .03);
+}
+
+.welcome-row h1,
+.module-heading h1 {
+  color: #f0f1ff;
+}
+
+.welcome-description {
+  color: #aeb6ce;
+}
+
+.eyebrow {
+  color: #b7aaff;
+}
+
+.section-block {
+  color: var(--text);
+}
+
+.demo-badge {
+  color: #f4d28a;
+  background: #3c3427;
+  border-color: #645338;
+}
+
+.stat-card,
+.panel,
+.quick-action-card,
+.dashboard-chart-panel,
+.diagnostic-chart,
+.diagnostic-panel,
+.teacher-summary-card,
+.teachers-table-card,
+.classes-summary-card,
+.classes-table-card,
+.year-panel,
+.year-card,
+.ie-panel,
+.gemini-validation {
+  color: var(--text);
+  background: linear-gradient(145deg, #252c43 0%, #20263a 100%);
+  border-color: #38415d;
+  box-shadow: 0 10px 24px rgba(4, 7, 18, .2), inset 0 1px 0 rgba(255, 255, 255, .045);
+}
+
+.stat-card {
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(126, 111, 227, .13), transparent 44%),
+    linear-gradient(145deg, #252c43 0%, #20263a 100%);
+}
+
+.stat-card:hover,
+.quick-action-card:hover {
+  border-color: #655b9f;
+  box-shadow: 0 18px 30px rgba(4, 7, 18, .3), 0 0 0 1px rgba(141, 125, 238, .08);
+}
+
+.stat-label,
+.stat-detail,
+.quick-action-copy span,
+.schedule-details span,
+.schedule-room small,
+.checklist-item > span,
+.module-step,
+.module-info-panel p {
+  color: #a4aec6;
+}
+
+.stat-value,
+.quick-action-copy strong,
+.schedule-details strong,
+.schedule-room span,
+.schedule-date strong,
+.teacher-summary-card strong,
+.classes-summary-card strong,
+.generation-panel h3 {
+  color: #edf0fc;
+}
+
+.stat-watermark {
+  color: #b6aaff;
+}
+
+.announcement-banner {
+  background:
+    radial-gradient(ellipse at 94% 0%, rgba(87, 181, 205, .2), transparent 35%),
+    linear-gradient(110deg, #29294c 0%, #30325b 58%, #343665 100%);
+  border-color: #47476f;
+  box-shadow: 0 14px 28px rgba(4, 7, 18, .28), inset 0 1px 0 rgba(255, 255, 255, .09);
+}
+
+.banner-copy p {
+  color: #c3c9df;
+}
+
+.banner-button {
+  color: #e8e5ff;
+  background: #343655;
+  border-color: #595b82;
+  box-shadow: 0 6px 14px rgba(2, 4, 14, .24), inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+
+.banner-button:hover {
+  color: #fff;
+  background: #41436a;
+}
+
+.dashboard-generation-card {
+  color: var(--text);
+  background:
+    radial-gradient(circle at 92% 8%, rgba(127, 103, 246, .2), transparent 29%),
+    linear-gradient(135deg, #252c43 0%, #20263a 62%, #292b4c 100%) !important;
+  border-color: #454365;
+}
+
+.dashboard-generation-card > div:first-child strong {
+  color: #f0efff;
+}
+
+.dashboard-generation-card > div:first-child p,
+.dashboard-generation-card > div:last-child p {
+  color: #aeb6ce;
+}
+
+.dashboard-generation-card > div:last-child {
+  color: #e7e9f8;
+  background: rgba(19, 25, 42, .62);
+  border-color: #414863;
+  box-shadow: 0 8px 18px rgba(4, 6, 18, .18);
+}
+
+.dashboard-chart-panel {
+  margin-top: 16px;
+}
+
+.diagnostic-chart {
+  background: #20263a;
+}
+
+.diagnostic-chart h3 {
+  color: #e9ecf8;
+}
+
+.diagnostic-chart > p,
+.bar-label,
+.bar-label small,
+.bar-value,
+.chart-legend,
+.day-bar {
+  color: #a5aec5;
+}
+
+.bar-track {
+  background: #353d55;
+}
+
+.bar-remaining {
+  background: #56617d;
+}
+
+.day-bar > div {
+  border-bottom-color: #414963;
+}
+
+.charts-state {
+  color: #a5aec5;
+}
+
+.charts-state.error {
+  color: #ff9a9d;
+}
+
+.quick-action-copy strong {
+  color: #e9ecf8;
+}
+
+.quick-action-arrow {
+  color: #9ba5c1;
+}
+
+.schedule-date {
+  border-color: #39415b;
+}
+
+.schedule-date span {
+  color: #a4aec6;
+}
+
+.schedule-row,
+.checklist-item {
+  color: #c6cce0;
+  border-bottom-color: #343c55;
+}
+
+.checklist-item:hover {
+  color: #c0b7ff;
+}
+
+.sample-note {
+  color: #dec17b;
+}
+
+.empty-state {
+  color: #a5aec5;
+}
+
+.generator-illustration {
+  background:
+    radial-gradient(ellipse at 50% 70%, rgba(125, 107, 241, .19), transparent 55%),
+    linear-gradient(145deg, #1d2439, #272c49);
+  border-color: #3b4262;
+}
+
+.illustration-calendar {
+  color: #292b49;
+  background: linear-gradient(145deg, #f8f7ff, #e9e7ff);
+}
+
+.page-footer {
+  color: #828da8;
+}
+
+.module-notice {
+  color: #f0d99a;
+  background: #342f28;
+  border-color: #5b4b35;
+}
+
+.module-notice strong {
+  color: #f0d99a;
+}
+
+.module-notice p {
+  color: #d2bd8c;
+}
+
+.module-setup-panel,
+.module-info-panel {
+  background: linear-gradient(145deg, #252c43, #20263a);
+}
+
+.module-step {
+  border-bottom-color: #39415a;
+}
+
+.module-step-number {
+  color: #c3b9ff;
+  background: #373653;
+}
+
+.year-panel label,
+.year-config-form label,
+.ie-panel label,
+.timetable-heading label,
+.timetable-config label,
+.timetable-actions label {
+  color: #d8dced;
+}
+
+.year-panel input,
+.year-panel select,
+.year-config-form textarea,
+.ie-panel select,
+.ie-panel textarea,
+.timetable-page select,
+.timetable-page input,
+.teachers-search,
+.classes-search,
+.search-box,
+.page-content input:not([type="checkbox"]):not([type="radio"]),
+.page-content select,
+.page-content textarea {
+  color: #e5e9f6;
+  background: #171e31;
+  border-color: #3b4561;
+}
+
+.year-panel input::placeholder,
+.year-config-form textarea::placeholder,
+.ie-panel textarea::placeholder,
+.page-content input::placeholder,
+.page-content textarea::placeholder {
+  color: #7f8aa5;
+}
+
+.teachers-search input,
+.classes-search input {
+  color: #e5e9f6;
+}
+
+.teachers-search input::placeholder,
+.classes-search input::placeholder {
+  color: #7f8aa5;
+}
+
+.teachers-refresh-button,
+.classes-secondary-btn,
+.year-actions .secondary,
+.year-chips button,
+.timetable-page .secondary,
+.session-edit {
+  color: #d6dcf0;
+  background: #303750;
+  border-color: #48516d;
+}
+
+.classes-summary-card div span,
+.classes-table-toolbar p,
+.year-card span,
+.year-card small,
+.academic-years-page p,
+.teachers-heading p,
+.teachers-summary-card > div > span,
+.classes-heading p,
+.timetable-heading p,
+.timetable-result-bar span,
+.timetable-validation span,
+.diagnostic-panel-heading span,
+.diagnostic-summary,
+.ie-panel th {
+  color: #a2acc4;
+}
+
+.teachers-heading,
+.classes-heading,
+.timetable-heading,
+.academic-years-page,
+.import-export-page {
+  color: #e6e9f6;
+}
+
+.teachers-alert-error p,
+.classes-alert-error p {
+  color: #ffb6b8;
+}
+
+.teachers-heading h1,
+.classes-heading h1,
+.timetable-heading h1,
+.academic-years-page h1,
+.import-export-page h1,
+.teachers-table-heading h2,
+.classes-table-toolbar h2 {
+  color: #eef0fb;
+}
+
+.teachers-table-heading,
+.classes-table-toolbar,
+.year-config-form,
+.year-block {
+  border-color: #39415b;
+}
+
+.teachers-table-card,
+.classes-table-card,
+.ie-panel,
+.year-panel,
+.year-card,
+.timetable-config,
+.timetable-result-bar,
+.timetable-grid-wrap,
+.diagnostic-panel,
+.session-assignment-panel,
+.semester-subject-preview {
+  color: #e5e9f6;
+  background: #20263a;
+  border-color: #39415b;
+}
+
+.teachers-table-card table,
+.classes-table,
+.ie-panel table,
+.timetable-grid {
+  color: #dce1f1;
+}
+
+.teachers-table-card th,
+.classes-table th,
+.ie-panel th,
+.timetable-grid thead th {
+  color: #c9c4ff;
+  background: #2b304b;
+}
+
+.teachers-table-card td,
+.classes-table td,
+.ie-panel td,
+.timetable-grid th,
+.timetable-grid td {
+  color: #dce1f1;
+  border-color: #363e57;
+}
+
+.classes-table tbody tr,
+.teachers-table-card tbody tr {
+  background: #20263a;
+}
+
+.classes-table tbody tr:nth-child(even),
+.teachers-table-card tbody tr:nth-child(even) {
+  background: #242b40;
+}
+
+.timetable-grid tbody th {
+  color: #e1e5f4;
+  background: #252c43;
+  box-shadow: 5px 0 12px rgba(0, 0, 0, .18);
+}
+
+.timetable-grid td {
+  background: rgba(32, 38, 58, .82);
+}
+
+.timetable-grid thead th {
+  background: linear-gradient(180deg, #343357, #2b304b);
+}
+
+.session-card {
+  color: #e1dcff;
+  background: #383657;
+  border-color: #55517f;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .2), inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+
+.session-card small {
+  color: #c2bddb;
+}
+
+.session-card.lab {
+  color: #c9f3e5;
+  background: #25473f;
+  border-color: #39695d;
+}
+
+.session-card.special {
+  color: #f4daa0;
+  background: #4a3e2d;
+}
+
+.timetable-break-row th {
+  color: #f1d68e;
+  background: #40382b;
+}
+
+.timetable-message,
+.timetable-validation,
+.year-message,
+.ie-message {
+  color: #d6ceff;
+  background: #302d4d;
+}
+
+.timetable-warnings,
+.unscheduled {
+  color: #f2d89e;
+  background: #393329;
+}
+
+.year-status-help,
+.year-chips button,
+.session-assignment-row,
+.semester-subject-preview li,
+.ai-answer {
+  color: #dce1f1;
+  background: #282f45;
+  border-color: #3b4561;
+}
+
+.year-config-form textarea,
+.year-block {
+  color: #dce1f1;
+}
+
+.academic-years-page > header span,
+.import-export-page header > span,
+.timetable-kicker,
+.teachers-eyebrow,
+.classes-eyebrow {
+  color: #b5aaff;
+}
+
+.day-checkboxes label,
+.generation-subject,
+.year-config-form h3,
+.year-panel h2,
+.ie-panel h2 {
+  color: #dce1f1;
+}
+
+.status-invalid,
+.gemini-validation-error,
+.teachers-alert-error,
+.classes-alert-error {
+  color: #ffb6b8;
+  background: #422d37;
+  border-color: #70404b;
+}
+
+.status-warning,
+.status-incomplete,
+.tone-warning,
+.validation-disagreement {
+  color: #f2d89f;
+  background: #3c3528;
+  border-color: #63533a;
+}
+
+.tone-error {
+  color: #ffb6b8;
+  background: #422d37;
+  border-color: #70404b;
+}
+
+.tone-info,
+.tone-category,
+.tone-recommendation,
+.deterministic-comparison {
+  color: #dce1f1;
+  background: #282f45;
+  border-color: #3b4561;
+}
+
+.tone-pass,
+.teachers-alert-success,
+.classes-alert-success {
+  color: #a7e6c6;
+  background: #233b36;
+  border-color: #3d6659;
+}
+
+.markdown-message blockquote,
+.markdown-message pre,
+.markdown-table-wrap th {
+  color: #dce1f1;
+  background: #282f45;
+  border-color: #3b4561;
+}
+
+.markdown-message {
+  color: #dce1f1;
+}
+
+.markdown-table-wrap td {
+  border-color: #3b4561;
+}
+
+.module-page .panel,
+.schedule-panel,
+.generation-panel,
+.checklist-panel {
+  color: #dce1f1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stat-card,
+  .quick-action-card {
+    transition: none;
+  }
+}
+
+.theme-picker {
+  display: grid;
+  gap: 4px;
+  min-width: 100px;
+  color: #aeb7ce;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.theme-picker select {
+  width: 100%;
+  padding: 8px 9px;
+  color: #e4e8f5;
+  background: #1b2235;
+  border: 1px solid #343c57;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 12px;
+}
+
+.theme-picker select:focus-visible {
+  outline: 3px solid #8e80f3;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .theme-picker {
+    flex: 0 1 105px;
+  }
+
+  .global-search {
+    flex: 1 1 100%;
+  }
+}
+
+:root[data-theme="white"] {
+  color-scheme: light;
+  --text: #222640;
+  --muted: #737b91;
+  --border: #e4e7f0;
+  --surface: #fff;
+  --surface-raised: #fff;
+  --canvas: #f3f5fa;
+}
+
+:root[data-theme="white"] body {
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 86% 0%, rgba(114, 97, 226, .09), transparent 34rem),
+    #f3f5fa;
+}
+
+:root[data-theme="white"] .sidebar {
+  color: #292b49;
+  background: linear-gradient(180deg, #fff, #f8f9fd);
+  border-color: #e4e7f0;
+  box-shadow: 8px 0 28px rgba(37, 41, 79, .06);
+}
+
+:root[data-theme="white"] .brand-copy h2,
+:root[data-theme="white"] .workspace-copy strong {
+  color: #252743;
+}
+
+:root[data-theme="white"] .brand-copy span,
+:root[data-theme="white"] .workspace-copy span {
+  color: #858ca1;
+}
+
+:root[data-theme="white"] .workspace-card {
+  background: #f4f5fb;
+  border-color: #e6e8f1;
+  box-shadow: none;
+}
+
+:root[data-theme="white"] .workspace-avatar {
+  color: #fff;
+  background: linear-gradient(145deg, #8171ef, #5d4bd9);
+}
+
+:root[data-theme="white"] .nav-heading {
+  color: #969bb0;
+}
+
+:root[data-theme="white"] .nav-item {
+  color: #686f87;
+}
+
+:root[data-theme="white"] .nav-item:hover {
+  color: #5140cb;
+  background: #f1efff;
+}
+
+:root[data-theme="white"] .nav-item.active {
+  color: #5140cb;
+  background: #eeebff;
+}
+
+:root[data-theme="white"] .help-card {
+  background: linear-gradient(145deg, #f2efff, #faf9ff);
+  border-color: #e6e1fb;
+}
+
+:root[data-theme="white"] .help-card > strong {
+  color: #302d53;
+}
+
+:root[data-theme="white"] .help-card p {
+  color: #777b91;
+}
+
+:root[data-theme="white"] .help-card button {
+  color: #fff;
+  background: linear-gradient(135deg, #7968f2, #5c4bd9);
+}
+
+:root[data-theme="white"] .topbar {
+  background: rgba(255, 255, 255, .9);
+  border-color: #e4e7f0;
+  box-shadow: 0 5px 18px rgba(37, 41, 79, .04);
+}
+
+:root[data-theme="white"] .breadcrumb,
+:root[data-theme="white"] .breadcrumb strong {
+  color: #343750;
+}
+
+:root[data-theme="white"] .icon-button,
+:root[data-theme="white"] .sidebar-toggle {
+  color: #636985;
+  background: #fff;
+  border-color: #e3e6ef;
+}
+
+:root[data-theme="white"] .academic-year-picker,
+:root[data-theme="white"] .theme-picker {
+  color: #70768d;
+}
+
+:root[data-theme="white"] .academic-year-picker select,
+:root[data-theme="white"] .theme-picker select,
+:root[data-theme="white"] .search-box {
+  color: #30344f;
+  background: #f8f9fc;
+  border-color: #e4e7f0;
+}
+
+:root[data-theme="white"] .search-box input {
+  color: #30344f;
+}
+
+:root[data-theme="white"] .search-box input::placeholder {
+  color: #9198aa;
+}
+
+:root[data-theme="white"] .search-box kbd {
+  color: #7e8499;
+  background: #fff;
+  border-color: #e5e7ef;
+}
+
+:root[data-theme="white"] .search-results {
+  color: #30344f;
+  background: #fff;
+  border-color: #e4e7f0;
+}
+
+:root[data-theme="white"] .search-results section > button {
+  color: #30344f;
+}
+
+:root[data-theme="white"] .search-results section > button:hover,
+:root[data-theme="white"] .search-results section > button.active {
+  background: #f1efff;
+}
+
+:root[data-theme="white"] .search-results section > strong,
+:root[data-theme="white"] .search-results small,
+:root[data-theme="white"] .search-results > p {
+  color: #737b91;
+}
+
+:root[data-theme="white"] .welcome-row {
+  background: linear-gradient(115deg, #fff, #f4f2ff);
+  border-color: #e5e2f5;
+  box-shadow: 0 15px 34px rgba(54, 48, 113, .07), inset 0 1px 0 #fff;
+}
+
+:root[data-theme="white"] .welcome-row h1,
+:root[data-theme="white"] .module-heading h1,
+:root[data-theme="white"] .page-content h1,
+:root[data-theme="white"] .page-content h2,
+:root[data-theme="white"] .page-content h3,
+:root[data-theme="white"] .section-heading h2,
+:root[data-theme="white"] .panel-heading h2 {
+  color: #262843;
+}
+
+:root[data-theme="white"] .welcome-description,
+:root[data-theme="white"] .section-heading p,
+:root[data-theme="white"] .panel-heading p,
+:root[data-theme="white"] .module-heading > div > p,
+:root[data-theme="white"] .page-content p {
+  color: #737b91;
+}
+
+:root[data-theme="white"] .eyebrow {
+  color: #6554d2;
+}
+
+:root[data-theme="white"] .stat-card,
+:root[data-theme="white"] .panel,
+:root[data-theme="white"] .quick-action-card,
+:root[data-theme="white"] .dashboard-chart-panel,
+:root[data-theme="white"] .diagnostic-chart,
+:root[data-theme="white"] .diagnostic-panel,
+:root[data-theme="white"] .teacher-summary-card,
+:root[data-theme="white"] .teachers-table-card,
+:root[data-theme="white"] .classes-summary-card,
+:root[data-theme="white"] .classes-table-card,
+:root[data-theme="white"] .year-panel,
+:root[data-theme="white"] .year-card,
+:root[data-theme="white"] .ie-panel,
+:root[data-theme="white"] .gemini-validation,
+:root[data-theme="white"] .page-content [class*="card"],
+:root[data-theme="white"] .page-content [class$="-panel"] {
+  color: #30344f !important;
+  background: #fff !important;
+  border-color: #e4e7f0 !important;
+  box-shadow: 0 8px 22px rgba(37, 41, 79, .055), inset 0 1px 0 #fff;
+}
+
+:root[data-theme="white"] .stat-value,
+:root[data-theme="white"] .teacher-summary-card strong,
+:root[data-theme="white"] .classes-summary-card strong,
+:root[data-theme="white"] .stat-label,
+:root[data-theme="white"] .stat-detail,
+:root[data-theme="white"] .quick-action-copy strong,
+:root[data-theme="white"] .schedule-details strong,
+:root[data-theme="white"] .schedule-room span,
+:root[data-theme="white"] .schedule-date strong,
+:root[data-theme="white"] .page-content strong,
+:root[data-theme="white"] .page-content label,
+:root[data-theme="white"] .page-content th,
+:root[data-theme="white"] .page-content td {
+  color: #30344f;
+}
+
+:root[data-theme="white"] .page-content small,
+:root[data-theme="white"] .stat-detail,
+:root[data-theme="white"] .stat-label,
+:root[data-theme="white"] .quick-action-copy span,
+:root[data-theme="white"] .schedule-date span,
+:root[data-theme="white"] .schedule-details span,
+:root[data-theme="white"] .schedule-room small,
+:root[data-theme="white"] .page-footer {
+  color: #7c8499;
+}
+
+:root[data-theme="white"] .page-content input:not([type="checkbox"]):not([type="radio"]),
+:root[data-theme="white"] .page-content select,
+:root[data-theme="white"] .page-content textarea,
+:root[data-theme="white"] .academic-year-picker select,
+:root[data-theme="white"] .theme-picker select {
+  color: #30344f;
+  background: #fff;
+  border-color: #dce1ec;
+}
+
+:root[data-theme="white"] .page-content input::placeholder,
+:root[data-theme="white"] .page-content textarea::placeholder {
+  color: #9299ab;
+}
+
+:root[data-theme="white"] .teachers-table-card th,
+:root[data-theme="white"] .classes-table th,
+:root[data-theme="white"] .ie-panel th,
+:root[data-theme="white"] .timetable-grid thead th {
+  color: #59617b;
+  background: #f3f5fa;
+}
+
+:root[data-theme="white"] .teachers-table-card td,
+:root[data-theme="white"] .classes-table td,
+:root[data-theme="white"] .ie-panel td,
+:root[data-theme="white"] .timetable-grid th,
+:root[data-theme="white"] .timetable-grid td {
+  color: #353a55;
+  border-color: #e6e9f1;
+}
+
+:root[data-theme="white"] .classes-table tbody tr:nth-child(even),
+:root[data-theme="white"] .teachers-table-card tbody tr:nth-child(even) {
+  background: #f8f9fc;
+}
+
+:root[data-theme="white"] .timetable-grid tbody th {
+  color: #353a55;
+  background: #f6f7fb;
+}
+
+:root[data-theme="white"] .timetable-grid td {
+  background: rgba(255, 255, 255, .9);
+}
+
+:root[data-theme="white"] .dashboard-generation-card {
+  color: #30344f;
+  background: linear-gradient(135deg, #fff, #f4f2ff) !important;
+  border-color: #e2def5;
+}
+
+:root[data-theme="white"] .dashboard-generation-card > div:first-child strong {
+  color: #262843;
+}
+
+:root[data-theme="white"] .dashboard-generation-card > div:last-child {
+  color: #30344f;
+  background: rgba(255, 255, 255, .82);
+  border-color: #e3e1ef;
+}
+
+:root[data-theme="white"] .diagnostic-chart h3 {
+  color: #30344f;
+}
+
+:root[data-theme="white"] .diagnostic-chart > p,
+:root[data-theme="white"] .bar-label,
+:root[data-theme="white"] .bar-label small,
+:root[data-theme="white"] .bar-value,
+:root[data-theme="white"] .chart-legend,
+:root[data-theme="white"] .day-bar {
+  color: #737b91;
+}
+
+:root[data-theme="white"] .bar-track {
+  background: #edf0f6;
+}
+
+:root[data-theme="white"] .bar-remaining {
+  background: #cdd3e2;
+}
+
+:root[data-theme="white"] .module-notice {
+  color: #66512b;
+  background: #fff9ec;
+  border-color: #f4e7c9;
+}
+
+:root[data-theme="white"] .module-notice strong {
+  color: #66512b;
+}
+
+:root[data-theme="white"] .module-notice p {
+  color: #897d64;
+}
+
+:root[data-theme="white"] .timetable-message,
+:root[data-theme="white"] .timetable-validation,
+:root[data-theme="white"] .year-message,
+:root[data-theme="white"] .ie-message {
+  color: #433294;
+  background: #f0edff;
+}
+
+:root[data-theme="white"] .timetable-warnings,
+:root[data-theme="white"] .unscheduled {
+  color: #775500;
+  background: #fff8e8;
+}
+
+:root[data-theme="white"] .session-card {
+  color: #3f3284;
+  background: #f0edff;
+  border-color: #e1dcfa;
+}
+
+:root[data-theme="white"] .session-card.lab {
+  color: #23634e;
+  background: #e8f7f1;
+}
+
+:root[data-theme="white"] .session-card.special {
+  color: #735111;
+  background: #fff2d8;
+}
+
+:root[data-theme="white"] .theme-picker {
+  color: #70768d;
+}
+
+:root[data-theme="black"] {
+  color-scheme: dark;
+  --text: #f1f1f3;
+  --muted: #a0a1a8;
+  --border: #292a2f;
+  --surface: #111214;
+  --surface-raised: #18191c;
+  --canvas: #08090b;
+}
+
+:root[data-theme="black"] body {
+  color: #f1f1f3;
+  background:
+    radial-gradient(ellipse at 80% 0%, rgba(116, 105, 177, .1), transparent 35rem),
+    #08090b;
+}
+
+:root[data-theme="black"] .sidebar {
+  background: linear-gradient(180deg, #090a0c, #111216);
+  border-color: #24252a;
+}
+
+:root[data-theme="black"] .topbar {
+  background: rgba(12, 13, 15, .95);
+  border-color: #25262b;
+}
+
+:root[data-theme="black"] .welcome-row {
+  background: radial-gradient(ellipse at 94% 0%, rgba(126, 111, 227, .13), transparent 40%), linear-gradient(120deg, #141519, #191a20);
+  border-color: #2a2b31;
+}
+
+:root[data-theme="black"] .stat-card,
+:root[data-theme="black"] .panel,
+:root[data-theme="black"] .quick-action-card,
+:root[data-theme="black"] .dashboard-chart-panel,
+:root[data-theme="black"] .diagnostic-chart,
+:root[data-theme="black"] .diagnostic-panel,
+:root[data-theme="black"] .teacher-summary-card,
+:root[data-theme="black"] .teachers-table-card,
+:root[data-theme="black"] .classes-summary-card,
+:root[data-theme="black"] .classes-table-card,
+:root[data-theme="black"] .year-panel,
+:root[data-theme="black"] .year-card,
+:root[data-theme="black"] .ie-panel,
+:root[data-theme="black"] .gemini-validation,
+:root[data-theme="black"] .page-content [class*="card"],
+:root[data-theme="black"] .page-content [class$="-panel"] {
+  color: #ededf0 !important;
+  background: linear-gradient(145deg, #18191d, #111214) !important;
+  border-color: #2b2c31 !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .025);
+}
+
+:root[data-theme="black"] .page-content,
+:root[data-theme="black"] .page-content h1,
+:root[data-theme="black"] .page-content h2,
+:root[data-theme="black"] .page-content h3,
+:root[data-theme="black"] .page-content strong,
+:root[data-theme="black"] .page-content label,
+:root[data-theme="black"] .page-content th,
+:root[data-theme="black"] .page-content td {
+  color: #ededf0;
+}
+
+:root[data-theme="black"] .page-content p,
+:root[data-theme="black"] .page-content small,
+:root[data-theme="black"] .section-heading p,
+:root[data-theme="black"] .panel-heading p,
+:root[data-theme="black"] .welcome-description,
+:root[data-theme="black"] .page-footer {
+  color: #a0a1a8;
+}
+
+:root[data-theme="black"] .academic-year-picker select,
+:root[data-theme="black"] .theme-picker select,
+:root[data-theme="black"] .search-box,
+:root[data-theme="black"] .page-content input:not([type="checkbox"]):not([type="radio"]),
+:root[data-theme="black"] .page-content select,
+:root[data-theme="black"] .page-content textarea {
+  color: #f1f1f3;
+  background: #0e0f11;
+  border-color: #303136;
+}
+
+:root[data-theme="black"] .search-box input {
+  color: #f1f1f3;
+}
+
+:root[data-theme="black"] .teachers-table-card th,
+:root[data-theme="black"] .classes-table th,
+:root[data-theme="black"] .ie-panel th,
+:root[data-theme="black"] .timetable-grid thead th {
+  color: #d2ccff;
+  background: #202126;
+}
+
+:root[data-theme="black"] .teachers-table-card td,
+:root[data-theme="black"] .classes-table td,
+:root[data-theme="black"] .ie-panel td,
+:root[data-theme="black"] .timetable-grid th,
+:root[data-theme="black"] .timetable-grid td {
+  color: #dedee2;
+  border-color: #2b2c31;
+}
+
+:root[data-theme="black"] .classes-table tbody tr:nth-child(even),
+:root[data-theme="black"] .teachers-table-card tbody tr:nth-child(even) {
+  background: #151619;
+}
+
+:root[data-theme="black"] .timetable-grid tbody th,
+:root[data-theme="black"] .timetable-grid td {
+  background: #141518;
+}
+
+:root[data-theme="black"] .dashboard-generation-card {
+  background: linear-gradient(135deg, #191a20, #111214) !important;
+}
+
+:root[data-theme="black"] .dashboard-generation-card > div:last-child {
+  background: rgba(8, 9, 11, .75);
+  border-color: #303136;
+}
+
+:root[data-theme="black"] .theme-picker {
+  color: #a0a1a8;
+}
+
+:root[data-theme="orange"] {
+  color-scheme: light;
+  --text: #422817;
+  --muted: #886b53;
+  --border: #f0d7bc;
+  --surface: #fffaf3;
+  --surface-raised: #fffdf9;
+  --canvas: #fff3e5;
+}
+
+:root[data-theme="orange"] body {
+  color: #422817;
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(241, 149, 70, .2), transparent 34rem),
+    radial-gradient(ellipse at 3% 70%, rgba(255, 190, 107, .14), transparent 30rem),
+    #fff3e5;
+}
+
+:root[data-theme="orange"] .sidebar {
+  color: #fff3e7;
+  background: linear-gradient(165deg, #432515, #573018 58%, #663619);
+  border-color: #784b2d;
+}
+
+:root[data-theme="orange"] .brand-mark,
+:root[data-theme="orange"] .help-icon {
+  background: linear-gradient(145deg, #ffae58, #e56e23);
+  box-shadow: 0 8px 18px rgba(114, 49, 16, .3), inset 0 1px 0 rgba(255, 255, 255, .3);
+}
+
+:root[data-theme="orange"] .brand-copy h2,
+:root[data-theme="orange"] .workspace-copy strong {
+  color: #fff4e8;
+}
+
+:root[data-theme="orange"] .brand-copy span,
+:root[data-theme="orange"] .workspace-copy span,
+:root[data-theme="orange"] .nav-heading {
+  color: #d0a98a;
+}
+
+:root[data-theme="orange"] .workspace-card {
+  background: rgba(255, 241, 225, .08);
+  border-color: rgba(255, 241, 225, .14);
+}
+
+:root[data-theme="orange"] .workspace-avatar {
+  color: #fff;
+  background: linear-gradient(145deg, #b45b2b, #81411f);
+}
+
+:root[data-theme="orange"] .nav-item {
+  color: #e5c4a8;
+}
+
+:root[data-theme="orange"] .nav-item:hover,
+:root[data-theme="orange"] .nav-item.active {
+  color: #fff5e9;
+  background: rgba(255, 172, 92, .17);
+}
+
+:root[data-theme="orange"] .nav-item.active::before {
+  background: linear-gradient(180deg, #ffd08b, #ff8e3d);
+  box-shadow: 0 0 12px rgba(255, 142, 61, .65);
+}
+
+:root[data-theme="orange"] .help-card {
+  background: rgba(255, 180, 103, .12);
+  border-color: rgba(255, 196, 137, .2);
+}
+
+:root[data-theme="orange"] .help-card > strong {
+  color: #fff2e2;
+}
+
+:root[data-theme="orange"] .help-card p {
+  color: #e0bfa1;
+}
+
+:root[data-theme="orange"] .help-card button {
+  color: #552c15;
+  background: linear-gradient(145deg, #fff2dd, #ffc888);
+}
+
+:root[data-theme="orange"] .topbar {
+  background: rgba(255, 250, 243, .92);
+  border-color: #f0d7bc;
+  box-shadow: 0 5px 18px rgba(117, 65, 26, .06);
+}
+
+:root[data-theme="orange"] .breadcrumb,
+:root[data-theme="orange"] .breadcrumb strong {
+  color: #59351d;
+}
+
+:root[data-theme="orange"] .icon-button,
+:root[data-theme="orange"] .sidebar-toggle {
+  color: #784b2d;
+  background: #fffaf3;
+  border-color: #ecd3b8;
+}
+
+:root[data-theme="orange"] .academic-year-picker,
+:root[data-theme="orange"] .theme-picker {
+  color: #815a3d;
+}
+
+:root[data-theme="orange"] .academic-year-picker select,
+:root[data-theme="orange"] .theme-picker select,
+:root[data-theme="orange"] .search-box {
+  color: #50351f;
+  background: #fffaf3;
+  border-color: #ebd5bd;
+}
+
+:root[data-theme="orange"] .search-box input {
+  color: #50351f;
+}
+
+:root[data-theme="orange"] .search-box input::placeholder {
+  color: #a88c72;
+}
+
+:root[data-theme="orange"] .search-box kbd {
+  color: #89674c;
+  background: #fff;
+  border-color: #eddbc7;
+}
+
+:root[data-theme="orange"] .search-results {
+  color: #50351f;
+  background: #fffaf3;
+  border-color: #ebd5bd;
+}
+
+:root[data-theme="orange"] .search-results section > button {
+  color: #50351f;
+}
+
+:root[data-theme="orange"] .search-results section > button:hover,
+:root[data-theme="orange"] .search-results section > button.active {
+  background: #ffecd7;
+}
+
+:root[data-theme="orange"] .search-results section > strong,
+:root[data-theme="orange"] .search-results small,
+:root[data-theme="orange"] .search-results > p {
+  color: #886b53;
+}
+
+:root[data-theme="orange"] .welcome-row {
+  background:
+    radial-gradient(ellipse at 94% 0%, rgba(242, 155, 74, .19), transparent 40%),
+    linear-gradient(115deg, #fffaf3, #fff0dc);
+  border-color: #f0d4b5;
+  box-shadow: 0 15px 34px rgba(117, 65, 26, .08), inset 0 1px 0 #fff;
+}
+
+:root[data-theme="orange"] .welcome-row::after {
+  border-color: rgba(222, 119, 44, .12);
+  box-shadow: 0 0 0 26px rgba(222, 119, 44, .04), 0 0 0 54px rgba(222, 119, 44, .025);
+}
+
+:root[data-theme="orange"] .welcome-row h1,
+:root[data-theme="orange"] .module-heading h1,
+:root[data-theme="orange"] .page-content h1,
+:root[data-theme="orange"] .page-content h2,
+:root[data-theme="orange"] .page-content h3,
+:root[data-theme="orange"] .section-heading h2,
+:root[data-theme="orange"] .panel-heading h2 {
+  color: #4a2c17;
+}
+
+:root[data-theme="orange"] .welcome-description,
+:root[data-theme="orange"] .section-heading p,
+:root[data-theme="orange"] .panel-heading p,
+:root[data-theme="orange"] .module-heading > div > p,
+:root[data-theme="orange"] .page-content p {
+  color: #886b53;
+}
+
+:root[data-theme="orange"] .eyebrow,
+:root[data-theme="orange"] .teachers-eyebrow,
+:root[data-theme="orange"] .classes-eyebrow,
+:root[data-theme="orange"] .timetable-kicker,
+:root[data-theme="orange"] .academic-years-page > header span,
+:root[data-theme="orange"] .import-export-page header > span {
+  color: #cf6824;
+}
+
+:root[data-theme="orange"] .primary-button,
+:root[data-theme="orange"] .teachers-primary-button,
+:root[data-theme="orange"] .classes-primary-btn,
+:root[data-theme="orange"] .timetable-page button,
+:root[data-theme="orange"] .year-panel button,
+:root[data-theme="orange"] .year-actions button,
+:root[data-theme="orange"] .ie-actions button,
+:root[data-theme="orange"] .ie-file {
+  color: #fffaf3;
+  background: linear-gradient(135deg, #f29a42, #dc6525);
+  border-color: #dc6525;
+  box-shadow: 0 7px 15px rgba(190, 83, 27, .2), inset 0 1px 0 rgba(255, 255, 255, .2);
+}
+
+:root[data-theme="orange"] .announcement-banner {
+  background:
+    radial-gradient(ellipse at 95% 0%, rgba(255, 201, 131, .2), transparent 34%),
+    linear-gradient(110deg, #713819, #92451d 58%, #a34d1c);
+  border-color: #a65e34;
+}
+
+:root[data-theme="orange"] .banner-copy strong {
+  color: #fff6ec;
+}
+
+:root[data-theme="orange"] .banner-copy p {
+  color: #f1d2b5;
+}
+
+:root[data-theme="orange"] .banner-icon {
+  color: #fff;
+  background: linear-gradient(145deg, #ffb85d, #e87527);
+}
+
+:root[data-theme="orange"] .banner-button {
+  color: #713819;
+  background: #fff1df;
+  border-color: #ffd1a2;
+}
+
+:root[data-theme="orange"] .stat-card,
+:root[data-theme="orange"] .panel,
+:root[data-theme="orange"] .quick-action-card,
+:root[data-theme="orange"] .dashboard-chart-panel,
+:root[data-theme="orange"] .diagnostic-chart,
+:root[data-theme="orange"] .diagnostic-panel,
+:root[data-theme="orange"] .teacher-summary-card,
+:root[data-theme="orange"] .teachers-table-card,
+:root[data-theme="orange"] .classes-summary-card,
+:root[data-theme="orange"] .classes-table-card,
+:root[data-theme="orange"] .year-panel,
+:root[data-theme="orange"] .year-card,
+:root[data-theme="orange"] .ie-panel,
+:root[data-theme="orange"] .gemini-validation,
+:root[data-theme="orange"] .page-content [class*="card"],
+:root[data-theme="orange"] .page-content [class$="-panel"] {
+  color: #50351f !important;
+  background: linear-gradient(145deg, #fffdf9, #fff8ef) !important;
+  border-color: #efd9c1 !important;
+  box-shadow: 0 9px 22px rgba(117, 65, 26, .07), inset 0 1px 0 #fff;
+}
+
+:root[data-theme="orange"] .stat-value,
+:root[data-theme="orange"] .teacher-summary-card strong,
+:root[data-theme="orange"] .classes-summary-card strong,
+:root[data-theme="orange"] .stat-label,
+:root[data-theme="orange"] .stat-detail,
+:root[data-theme="orange"] .quick-action-copy strong,
+:root[data-theme="orange"] .schedule-details strong,
+:root[data-theme="orange"] .schedule-room span,
+:root[data-theme="orange"] .schedule-date strong,
+:root[data-theme="orange"] .page-content strong,
+:root[data-theme="orange"] .page-content label,
+:root[data-theme="orange"] .page-content th,
+:root[data-theme="orange"] .page-content td {
+  color: #50351f;
+}
+
+:root[data-theme="orange"] .page-content small,
+:root[data-theme="orange"] .stat-detail,
+:root[data-theme="orange"] .stat-label,
+:root[data-theme="orange"] .quick-action-copy span,
+:root[data-theme="orange"] .schedule-date span,
+:root[data-theme="orange"] .schedule-details span,
+:root[data-theme="orange"] .schedule-room small,
+:root[data-theme="orange"] .page-footer {
+  color: #886b53;
+}
+
+:root[data-theme="orange"] .page-content input:not([type="checkbox"]):not([type="radio"]),
+:root[data-theme="orange"] .page-content select,
+:root[data-theme="orange"] .page-content textarea {
+  color: #50351f;
+  background: #fffdf9;
+  border-color: #e8ceb2;
+}
+
+:root[data-theme="orange"] .page-content input::placeholder,
+:root[data-theme="orange"] .page-content textarea::placeholder {
+  color: #a88c72;
+}
+
+:root[data-theme="orange"] .teachers-table-card th,
+:root[data-theme="orange"] .classes-table th,
+:root[data-theme="orange"] .ie-panel th,
+:root[data-theme="orange"] .timetable-grid thead th {
+  color: #75421f;
+  background: #ffecd8;
+}
+
+:root[data-theme="orange"] .teachers-table-card td,
+:root[data-theme="orange"] .classes-table td,
+:root[data-theme="orange"] .ie-panel td,
+:root[data-theme="orange"] .timetable-grid th,
+:root[data-theme="orange"] .timetable-grid td {
+  color: #563a24;
+  border-color: #f0dfcd;
+}
+
+:root[data-theme="orange"] .classes-table tbody tr:nth-child(even),
+:root[data-theme="orange"] .teachers-table-card tbody tr:nth-child(even) {
+  background: #fff6eb;
+}
+
+:root[data-theme="orange"] .timetable-grid tbody th {
+  color: #563a24;
+  background: #fff3e4;
+}
+
+:root[data-theme="orange"] .timetable-grid td {
+  background: rgba(255, 250, 243, .9);
+}
+
+:root[data-theme="orange"] .dashboard-generation-card {
+  color: #50351f;
+  background: linear-gradient(135deg, #fffdf9, #fff1df) !important;
+  border-color: #efd4b7;
+}
+
+:root[data-theme="orange"] .dashboard-generation-card > div:first-child strong {
+  color: #4a2c17;
+}
+
+:root[data-theme="orange"] .dashboard-generation-card > div:last-child {
+  color: #50351f;
+  background: rgba(255, 249, 240, .9);
+  border-color: #ecd3b8;
+}
+
+:root[data-theme="orange"] .diagnostic-chart h3 {
+  color: #50351f;
+}
+
+:root[data-theme="orange"] .diagnostic-chart > p,
+:root[data-theme="orange"] .bar-label,
+:root[data-theme="orange"] .bar-label small,
+:root[data-theme="orange"] .bar-value,
+:root[data-theme="orange"] .chart-legend,
+:root[data-theme="orange"] .day-bar {
+  color: #886b53;
+}
+
+:root[data-theme="orange"] .bar-used,
+:root[data-theme="orange"] .room-used,
+:root[data-theme="orange"] .day-bar i {
+  background: #e8792d;
+}
+
+:root[data-theme="orange"] .bar-track {
+  background: #f5e5d4;
+}
+
+:root[data-theme="orange"] .bar-remaining {
+  background: #e7cdb5;
+}
+
+:root[data-theme="orange"] .timetable-message,
+:root[data-theme="orange"] .timetable-validation,
+:root[data-theme="orange"] .year-message,
+:root[data-theme="orange"] .ie-message {
+  color: #77411e;
+  background: #ffead5;
+}
+
+:root[data-theme="orange"] .timetable-warnings,
+:root[data-theme="orange"] .unscheduled {
+  color: #794517;
+  background: #fff0cf;
+}
+
+:root[data-theme="orange"] .session-card {
+  color: #7b431e;
+  background: #ffead7;
+  border-color: #f5cfaa;
+}
+
+:root[data-theme="orange"] .session-card.lab {
+  color: #28614d;
+  background: #e5f4e9;
+}
+
+:root[data-theme="orange"] .session-card.special {
+  color: #75471c;
+  background: #ffedc9;
+}
+
+:root[data-theme="orange"] .module-notice {
+  color: #71431f;
+  background: #fff0d9;
+  border-color: #f0d4a9;
+}
+
+:root[data-theme="orange"] .module-notice strong {
+  color: #71431f;
+}
+
+:root[data-theme="orange"] .module-notice p {
+  color: #886b53;
+}
+
+:root[data-theme="orange"] .theme-picker {
+  color: #815a3d;
+}
+
+@media (max-width: 900px) {
+  .topbar-actions {
+    flex-wrap: wrap;
+  }
+
+  .theme-picker {
+    min-width: 95px;
+  }
+}
+
+:root[data-theme="white"] .timetable-page {
+  color: #30344f;
+}
+
+:root[data-theme="white"] .timetable-config,
+:root[data-theme="white"] .timetable-result-bar,
+:root[data-theme="white"] .semester-subject-preview,
+:root[data-theme="white"] .session-assignment-panel {
+  color: #30344f;
+  background: #fff;
+  border-color: #e4e7f0;
+}
+
+:root[data-theme="white"] .semester-subject-preview li,
+:root[data-theme="white"] .session-assignment-row {
+  color: #30344f;
+  background: #f8f9fc;
+  border-color: #e6e9f1;
+}
+
+:root[data-theme="white"] .timetable-config label,
+:root[data-theme="white"] .timetable-config legend,
+:root[data-theme="white"] .semester-subject-preview strong,
+:root[data-theme="white"] .session-assignment-panel summary,
+:root[data-theme="white"] .timetable-result-bar strong {
+  color: #30344f;
+}
+
+:root[data-theme="white"] .semester-subject-preview li small,
+:root[data-theme="white"] .all-semesters-toggle small,
+:root[data-theme="white"] .timetable-result-bar small,
+:root[data-theme="white"] .timetable-result-bar span {
+  color: #6f7890;
+}
+
+:root[data-theme="white"] .timetable-grid-wrap {
+  background: #fff;
+}
+
+:root[data-theme="white"] .empty-slot {
+  color: #8991a5;
+}
+
+:root[data-theme="black"] .timetable-page {
+  color: #ededf0;
+}
+
+:root[data-theme="black"] .timetable-config,
+:root[data-theme="black"] .timetable-result-bar,
+:root[data-theme="black"] .semester-subject-preview,
+:root[data-theme="black"] .session-assignment-panel {
+  color: #ededf0;
+  background: #111214;
+  border-color: #2b2c31;
+}
+
+:root[data-theme="black"] .semester-subject-preview li,
+:root[data-theme="black"] .session-assignment-row {
+  color: #ededf0;
+  background: #18191d;
+  border-color: #2b2c31;
+}
+
+:root[data-theme="black"] .timetable-config label,
+:root[data-theme="black"] .timetable-config legend,
+:root[data-theme="black"] .semester-subject-preview strong,
+:root[data-theme="black"] .session-assignment-panel summary,
+:root[data-theme="black"] .timetable-result-bar strong {
+  color: #ededf0;
+}
+
+:root[data-theme="black"] .semester-subject-preview li small,
+:root[data-theme="black"] .all-semesters-toggle small,
+:root[data-theme="black"] .timetable-result-bar small,
+:root[data-theme="black"] .timetable-result-bar span {
+  color: #a0a1a8;
+}
+
+:root[data-theme="black"] .timetable-grid-wrap {
+  background: #111214;
+}
+
+:root[data-theme="black"] .empty-slot {
+  color: #686a72;
+}
+
+:root[data-theme="orange"] .timetable-page {
+  color: #50351f;
+}
+
+:root[data-theme="orange"] .timetable-config,
+:root[data-theme="orange"] .timetable-result-bar,
+:root[data-theme="orange"] .semester-subject-preview,
+:root[data-theme="orange"] .session-assignment-panel {
+  color: #50351f;
+  background: #fffdf9;
+  border-color: #efd9c1;
+}
+
+:root[data-theme="orange"] .semester-subject-preview li,
+:root[data-theme="orange"] .session-assignment-row {
+  color: #50351f;
+  background: #fff6eb;
+  border-color: #efd9c1;
+}
+
+:root[data-theme="orange"] .timetable-config label,
+:root[data-theme="orange"] .timetable-config legend,
+:root[data-theme="orange"] .semester-subject-preview strong,
+:root[data-theme="orange"] .session-assignment-panel summary,
+:root[data-theme="orange"] .timetable-result-bar strong {
+  color: #50351f;
+}
+
+:root[data-theme="orange"] .semester-subject-preview li small,
+:root[data-theme="orange"] .all-semesters-toggle small,
+:root[data-theme="orange"] .timetable-result-bar small,
+:root[data-theme="orange"] .timetable-result-bar span {
+  color: #886b53;
+}
+
+:root[data-theme="orange"] .empty-slot {
+  color: #a88c72;
+}

@@ -1,0 +1,25 @@
+﻿.ai-question-panel form {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.ai-question-panel textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.ai-answer {
+  margin-top: 20px;
+  padding: 16px 18px;
+  border: 1px solid #e2e6f0;
+  border-radius: 12px;
+  background: #f8f9fc;
+  color: #24324a;
+}
+
+.ai-answer p {
+  margin: 8px 0 0;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "className": "CSE-III",
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "section": "A",
+    "academicYear": "2026-2027",
+    "studentStrength": null,
+    "preferredRoom": "LHC301",
+    "isActive": true
+  },
+  {
+    "className": "CSE-III",
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "section": "B",
+    "academicYear": "2026-2027",
+    "studentStrength": null,
+    "preferredRoom": "LHC303",
+    "isActive": true
+  },
+  {
+    "className": "CSE-III",
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "section": "C",
+    "academicYear": "2026-2027",
+    "studentStrength": null,
+    "preferredRoom": "LHC304",
+    "isActive": true
+  },
+  {
+    "className": "CSE-III",
+    "department": "Computer Science & Engineering",
+    "semester": 3,
+    "section": "D",
+    "academicYear": "2026-2027",
+    "studentStrength": null,
+    "preferredRoom": "LHC305",
+    "isActive": true
+  }
+]

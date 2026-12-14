@@ -1,0 +1,855 @@
+[
+  {
+    "teacherId": "SEM3T001",
+    "name": "AKK",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-A",
+      "CSL38-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T002",
+    "name": "Akshatha Kamath",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS33-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T003",
+    "name": "BG",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T004",
+    "name": "DPK",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T005",
+    "name": "DRB",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T006",
+    "name": "Darshana Naik",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSAEC37-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T007",
+    "name": "Dr Akshata S Bhayyar",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS32-III-B",
+      "CS32-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T008",
+    "name": "Dr Bharathi M C",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS31-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T009",
+    "name": "Dr Geetha J",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS35-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T010",
+    "name": "Dr Manidipa Pal",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS31-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T011",
+    "name": "Dr Manjula R Chougala",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS32-III-A",
+      "CS32-III-C",
+      "CSAEC37-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T012",
+    "name": "Dr Praveena M",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS31-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T013",
+    "name": "Dr R Chinna Appala Naidu",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS34-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T014",
+    "name": "Dr S Seema",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS35-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T015",
+    "name": "Dr Sangeetha J",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS33-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T016",
+    "name": "Dr Sushma B",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS33-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T017",
+    "name": "Dr Uma M",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS31-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T018",
+    "name": "Industry Expert",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSSL2-III-A",
+      "CSSL2-III-B",
+      "CSSL2-III-C",
+      "CSSL2-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T019",
+    "name": "MA",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-C",
+      "CSL39-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T020",
+    "name": "MG",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T021",
+    "name": "MRC",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T022",
+    "name": "Mamatha A",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS34-III-C",
+      "CS34-III-D",
+      "CS35-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T023",
+    "name": "NPK",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T024",
+    "name": "NSB",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T025",
+    "name": "Nandini S B",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS33-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T026",
+    "name": "PK",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-A",
+      "CSL39-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T027",
+    "name": "PN",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T028",
+    "name": "Pradeep Kumar D",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS34-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T029",
+    "name": "Priya K",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSAEC37-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T030",
+    "name": "RDF-BD",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T031",
+    "name": "RDF-SBN",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T032",
+    "name": "RDF-YKS",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-B",
+      "CSL39-III-C",
+      "CSL39-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T033",
+    "name": "RJ",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T034",
+    "name": "SB",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-B",
+      "CSL38-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T035",
+    "name": "SJ",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T036",
+    "name": "SK",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T037",
+    "name": "SM",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T038",
+    "name": "Sahil Kumar Jamwal",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "UHV36-III-A",
+      "UHV36-III-D"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T039",
+    "name": "Soumya C S",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CS35-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T040",
+    "name": "Swetha M",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "UHV36-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T041",
+    "name": "US",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL39-III-A",
+      "CSL39-III-B",
+      "CSL39-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T042",
+    "name": "Uzma Sulthana",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSAEC37-III-A"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T043",
+    "name": "VGS",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "CSL38-III-C"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  },
+  {
+    "teacherId": "SEM3T044",
+    "name": "Veena G S",
+    "email": null,
+    "department": "Computer Science & Engineering",
+    "subjects": [
+      "UHV36-III-B"
+    ],
+    "maxWeeklyHours": 20,
+    "availableDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isActive": true
+  }
+]
